@@ -1,0 +1,14 @@
+One website I use regularly is YouTube. I find it very well-designed and user-friendly. The interface is simple and easy to navigate, even for someone who has zero knowledge about tech. I like that I can search for any type of video and get quick results, and the recommendation system often shows me content I actually enjoy. The layout is also clean, with clear icons and a responsive design that works smoothly on both phone and laptop. From a user’s point of view, what makes YouTube effective is how fast it loads, how organized the content is which eases workflow and enhances learning , and how easily users can interact through likes, comments, and subscriptions.
+
+By the end of this cohort, I hope to build a simple but professional website or web application that looks modern and works well across all devices. I want to gain real confidence in writing clean code and understanding how the front and back parts of a site connect.
+
+The part of frontend development I’m most excited to learn about is JavaScript and how it brings web pages to life through interactivity. I’m also eager to learn about responsive design and how to make a site look good on any screen. However, I feel a bit nervous about debugging errors and handling complex layouts, since they can sometimes be confusing. Overall, I’m looking forward to improving and creating something I can be proud of.
+
+
+My choice of websites are YouTube, Twitter (X), and Wikipedia . Then i used the “Inspect Element” tool to check their HTML structures. At first, it looked a bit confusing because there were many divs and classes which i have zero knowledge of , but after a while  and use of  chatGPT ,I started understanding some parts.
+
+On YouTube, I noticed how neatly the video section and sidebar were arranged inside different div containers. The developers used clear class names like “video-container” and “sidebar-content,” which made it easy to know what each part controls. I also saw that each image and thumbnail had something called an alt text, which helps describe the image in case it doesn’t load or for people using screen readers.
+
+On Twitter, I saw a lot of JavaScript files and comments left by developers, which showed how complex social media websites can be. Wikipedia’s structure looked simpler and well-organized, and I liked how their links and text formatting were handled with basic HTML tags.
+
+Overall, this exercise helped me get familiar with how websites are built behind the scenes and made me more curious to learn how everything connects to make a full webpage work.
